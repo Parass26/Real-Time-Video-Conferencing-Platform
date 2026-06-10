@@ -5,7 +5,7 @@ myVideo.muted= true;
 
 var peer = new Peer(undefined,{
   host: '/',
-  port: 443,
+  port: 3030,
   path: '/peerjs'
 });
 let myVideoStream
